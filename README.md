@@ -7,7 +7,7 @@
 **KI-Consultant · Fullstack Developer · KI-Enginner · Influencer**  
 Hamburg 🇩🇪 · [HR-CodeLabs GbR](mailto:o.hees@hr-codelabs.de)
 
-[![Aiianer](https://img.shields.io/badge/Aiianer-E53E3E?style=for-the-badge&logoColor=white)](https://aiianer.de)
+[![PaiBot](https://img.shields.io/badge/PaiBot-E53E3E?style=for-the-badge&logoColor=lime)](https://paibot.de)
 [![Lokyy Agentur](https://img.shields.io/badge/Lokky-0A0A0A?style=for-the-badge&logoColor=white)](https://lokyy.de)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@aiianer)
 [![Community](https://img.shields.io/badge/Skool-0A0A0A?style=for-the-badge&logoColor=white)](https://aiianer.de)
