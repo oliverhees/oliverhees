@@ -8,9 +8,9 @@
 Hamburg 🇩🇪 · [HR-CodeLabs GbR](mailto:o.hees@hr-codelabs.de)
 
 [![PaiBot](https://img.shields.io/badge/PaiBot-E53E3E?style=for-the-badge&logoColor=lime)](https://paibot.de)
-[![Lokyy Agentur](https://img.shields.io/badge/Lokky-0A0A0A?style=for-the-badge&logoColor=white)](https://lokyy.de)
+[![Lokyy KI-Arbeitsplatz](https://img.shields.io/badge/Lokky-Ki-Arbeitsplatz-0A0A0A?style=for-the-badge&logoColor=white)](https://lokyy.de)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@aiianer)
-[![Community](https://img.shields.io/badge/Skool-0A0A0A?style=for-the-badge&logoColor=white)](https://aiianer.de)
+[![Community](https://img.shields.io/badge/Community-0A0A0A?style=for-the-badge&logoColor=white)](https://aiianer.de)
 [![Email](https://img.shields.io/badge/Email-E53E3E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:o.hees@hr-codelabs.de)
 
 </div>
